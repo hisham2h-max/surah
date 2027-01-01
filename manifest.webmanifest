@@ -1,0 +1,26 @@
+{
+  "name": "وردي في الصلاة",
+  "short_name": "وردي",
+  "description": "قائمة السور والأقسام ودورات القراءة — يعمل دون إنترنت على هذا الجهاز",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8f3",
+  "theme_color": "#145d51",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

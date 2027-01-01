@@ -1,0 +1,6 @@
+Quran verse text in quran-data.json is adapted from Quran LaTeX package, qurantext-simple.def.
+Copyright (c) 2015-2024 Seiied-Mohammad-Javad Razavian <javadr@gmail.com>
+License: LaTeX Project Public License version 1.3c or later.
+Source: https://ctan.org/pkg/quran
+Changes: TeX markup, vowel marks, symbols and non-verse introductory basmala stripped to supply simple Arabic reading previews. Verse order and numbering preserved.
+This adapted data is distributed under LPPL 1.3c-or-later.
